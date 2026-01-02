@@ -63,11 +63,26 @@ Current input device: keyboard only.
 - Tested on Linux
 
 ## Screenshots
+### Main Menu Screen
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/main-menu.png?raw=true)
+
+### Level Selection Screen
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/level-selector.png?raw=true)
+
+### Help Screen
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/help.png?raw=true)
+
+### Level 1 loaded
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/level1.png?raw=true)
+
+### Level 2 loaded 
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/level2.png?raw=true)
+
+### Level 2 loaded (Debug mode enabled)
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/level2-debug-mode.png?raw=true)
+
+### Level 2 loaded (Showing a message)
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/level2-message-box.png?raw=true)
+
+### Level 2 loaded (Map 2 is active)
 ![Screenshot](https://raw.githubusercontent.com/tomastoews/dungeon-game/main/screenshots/level2-map2.png?raw=true)
